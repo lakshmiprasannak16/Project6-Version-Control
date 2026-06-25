@@ -8,3 +8,5 @@ This repository demonstrates Git version control for a Terraform project.
 - outputs.tf
 
 Project 6 - Version Control Infrastructure
+
+Updated documentation for Project 6.
